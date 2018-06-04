@@ -19,7 +19,7 @@
 
 ## 1. Every new song which we add belongs to user.
 ## 2. When we add new artist, he must have a least one song already in the database.
-## 3. The chords doesn't depend on anything.
+## 3. The chord doesn't depend on anything.
 
 # Where you can find our site?
 
