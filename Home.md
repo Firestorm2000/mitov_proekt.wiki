@@ -3,6 +3,6 @@
 # What we have?
 1. Adding,editing,showing and destoying a song,chord and artist.For more info 
 2. Users
-3. Search machine
+3. Search machine [For more info](https://github.com/Firestorm2000/mitov_proekt/wiki/SearchMachine)
 
 
