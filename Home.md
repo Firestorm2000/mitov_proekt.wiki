@@ -3,6 +3,12 @@
 
 ![](https://github.com/Firestorm2000/stuff/blob/master/welcomePage.png)
 
+# Why to use our site?
+## 1. It's pretty easy to use.
+## 2. You can make a great collections of songs.
+## 3. You are helping others each time you upload new song.
+## 4. It's like open source, you can edit and improving the quality of each song.
+
 # What we have?
 ## 1. Adding, [editing](https://github.com/Firestorm2000/mitov_proekt/wiki/Edit), [showing](https://github.com/Firestorm2000/mitov_proekt/wiki/Show), [showing all](https://github.com/Firestorm2000/mitov_proekt/wiki/Show-All) and destoying a song,chord and artist.
 ## 2. [Users](https://github.com/Firestorm2000/mitov_proekt/wiki/Users)
