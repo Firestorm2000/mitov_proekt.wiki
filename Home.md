@@ -1,6 +1,3 @@
 # Welcome to the Chords learning !
-## Нашия сайт е относно лесния достъп до известни песни и тяхното изсвирване на китара
-
-
-
-
+## The idea came from the site Ultimate gitar tabs,which provides songs with their chords,strumming pattern and other stuff.
+![](https://postimg.cc/image/5sidn1lrf/)
