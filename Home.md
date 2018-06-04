@@ -15,5 +15,9 @@
 ## 2. When we add new artist, he must have a least one song already in the database.
 ## 3. The chords doesn't depend on anything.
 
+# Where you can find our site?
+
+## For now it's only hosted on our local server.
+## [Routes](https://github.com/Firestorm2000/mitov_proekt/wiki/Routes) for the one's who are interested in the structure of the site.
 
 
