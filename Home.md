@@ -9,7 +9,7 @@
 ## 3. [Search machine](https://github.com/Firestorm2000/mitov_proekt/wiki/SearchMachine)
 
 
-# How are connected the songs with the artist and users
+# How are connected the songs with the artist and users?
 
 ## 1. Every new song which we add belongs to user.
 ## 2. When we add new artist, he must have a least one song already in the database.
