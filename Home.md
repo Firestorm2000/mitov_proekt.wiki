@@ -17,7 +17,7 @@
 
 # Where you can find our site?
 
-## For now it's only hosted on our local server.
-## [Routes](https://github.com/Firestorm2000/mitov_proekt/wiki/Routes) for the one's who are interested in the structure of the site.
+## 1. For now it's only hosted on our local server.
+## 2. [Routes](https://github.com/Firestorm2000/mitov_proekt/wiki/Routes) for the one's who are interested in the structure of the site.
 
 
